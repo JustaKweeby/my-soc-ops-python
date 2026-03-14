@@ -1,0 +1,42 @@
+Metadata-Version: 2.4
+Name: my-soc-ops-python
+Version: 0.1.0
+Summary: SOC Operations Python Tools
+Author-email: Your Name <your.email@example.com>
+License: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: scikit-learn
+Requires-Dist: requests
+Requires-Dist: python-dotenv
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: flake8; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+
+# my-soc-ops-python
+
+SOC Operations Python Tools - A collection of tools for security operations center (SOC) tasks.
+
+## Installation
+
+```bash
+pip install -e .
+```
+
+## Development
+
+```bash
+pip install -e ".[dev]"
+pytest
+```
+
+## Usage
+
+```bash
+python -m my_soc_ops_python.main
+```

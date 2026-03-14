@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+requests
+python-dotenv
+
+[dev]
+pytest
+black
+flake8
+mypy
